@@ -1,4 +1,11 @@
 # src/__init__.py
+# FROZEN: this repository is the OLD simulation code, kept only until deletion.
+# The reference code is ../opt_bin_resp. Set OPT_BIN_RESP_OLD_ALLOW=1 to override.
+import os as _os
+if _os.environ.get("OPT_BIN_RESP_OLD_ALLOW") != "1":
+    raise RuntimeError(
+        "opt_bin_resp_old is frozen and will be deleted: use opt_bin_resp instead. "
+        "Set OPT_BIN_RESP_OLD_ALLOW=1 to import it anyway.")
 
 from .environment import (
     SymmetricLigandEnvironment,

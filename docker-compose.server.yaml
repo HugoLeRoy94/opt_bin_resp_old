@@ -1,6 +1,8 @@
 services:
   gpu-runner:
     user: "root"
+    image: opt_bin_resp-gpu-runner
+    pull_policy: never
     build: 
       context: .
       args:
@@ -13,7 +15,7 @@ services:
       - ./src:/app/src:ro,z
       - ./tasks:/app/tasks:z
       #- ./analysis:/app/analysis:z
-      - /storage/leroy/data:/app/data:z 
+      - /storage/leroy/data_old:/app/data:z 
     deploy:
       resources:
         reservations:
