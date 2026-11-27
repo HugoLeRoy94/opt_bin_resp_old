@@ -90,7 +90,7 @@ for ax, D in zip(axes[0], DS):
     ax.plot([], [], "k-", lw=2.2, label="small-R theory (R <= D+1)")
     ax.plot([], [], "k:", lw=1.5, label="small-R theory, extrapolated")
     ax.plot([], [], "k--", lw=1.5, label="large-R expansion")
-    ax.plot(rr, D * np.log2(rr), "k-.", lw=1.0, label="D log2 R")
+    ax.plot(rr, (D) * np.log2(rr)-2, "k-.", lw=1.0, label="D log2 R")
     ax.axvline(D ** 2, color="grey", lw=1.0)
     ax.text(D ** 2 * 1.04, 0.3, "R = D$^2$", color="grey", fontsize=8)
     # the extrapolated small-R line reaches R bits; let it leave the frame

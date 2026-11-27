@@ -146,7 +146,7 @@ for cs, sub in df.groupby("conc_std"):
                     mfc="white" if hollow else col, lw=.8)
     ax.plot([], [], "o", color=col, label=LAB[cs])
 rs = np.geomspace(D, top_R, 50)
-ax.plot(rs, top_MI + D * np.log2(rs / top_R), "k-.", lw=1.2, label=f"slope D log2 R (D = {D})")
+ax.plot(rs, top_MI + D*np.log2(rs / top_R), "k-.", lw=1.2, label=f"slope D log2 R (D = {D})")
 ax.plot([], [], "ko", mfc="white", label="estimate unreliable")
 ax.axvline(D, color="grey", lw=.8)
 ax.text(D * 1.02, .5, "R = D", rotation=90, fontsize=8, color="grey")

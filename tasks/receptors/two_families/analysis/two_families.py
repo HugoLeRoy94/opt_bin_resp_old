@@ -36,7 +36,7 @@ for path, grp in df.groupby("path"):
     a = TF.array_of(env, ri)
     dec = TF.decompose(a)
     c = a["centres"]
-    rows.append(dict(path=path, R=int(r["n_genes"]), MI=r[MI_COL], miss=r[MISS],
+    rows.append(dict(path=path, MI=r[MI_COL], miss=r[MISS],
                      ceil=r[CEIL], D=int(r["latent_dim"]), conc_std=float(r["conc_std"]),
                      lam=a["lam"], Emax=float(a["Emax"].mean()),
                      centre_dist=float(np.linalg.norm(c[0] - c[1])),
